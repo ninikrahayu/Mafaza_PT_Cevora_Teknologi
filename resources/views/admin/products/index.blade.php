@@ -2,8 +2,8 @@
     <div class='space-y-6'>
         <div class='flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between'>
             <div>
-                <p class='text-[9px] uppercase tracking-[0.26em] text-brand-mocha'>Katalog</p>
-                <h2 class='mt-1 font-display text-3xl text-brand-espresso sm:text-4xl'>Produk</h2>
+
+                <h2 class='font-display text-3xl text-brand-espresso sm:text-4xl'>Produk</h2>
             </div>
 
             <a href='{{ route('admin.products.create') }}' class='inline-flex shrink-0 items-center justify-center gap-3 self-start rounded-full bg-brand-espresso px-5 py-3 text-[9px] uppercase tracking-[0.18em] text-brand-cream transition hover:bg-brand-espresso/90 sm:self-auto'>
@@ -23,7 +23,7 @@
         <form method='GET' action='{{ route('admin.products.index') }}' class='flex flex-col gap-3 sm:flex-row sm:items-center'>
             <div class='relative flex-1'>
                 <label for='q' class='sr-only'>Cari produk</label>
-                <input id='q' name='q' type='search' value='{{ $search }}' placeholder='Cari nama atau slug produk'
+                <input id='q' name='q' type='search' value='{{ $search }}' placeholder='Cari nama produk'
                     class='w-full rounded-full border border-brand-sand bg-brand-cream px-5 py-3.5 text-sm text-brand-espresso outline-none transition placeholder:text-brand-mocha/50 focus:border-brand-taupe focus:ring-2 focus:ring-brand-rose/20'>
             </div>
 
@@ -74,7 +74,6 @@
                                 <tr class='align-middle'>
                                     <td class='px-5 py-4 sm:px-6'>
                                         <p class='font-medium text-brand-espresso'>{{ $product->name }}</p>
-                                        <p class='mt-1 text-[10px] text-brand-mocha'>/{{ $product->slug }}</p>
                                     </td>
                                     <td class='px-5 py-4 text-brand-mocha'>{{ $product->category?->name ?? 'Tanpa kategori' }}</td>
                                     <td class='px-5 py-4 text-brand-mocha'>{{ $product->variants_count }}</td>

@@ -3,11 +3,11 @@
         <div class='w-full max-w-md rounded-[2rem] border border-brand-sand bg-brand-cream p-6 shadow-xl shadow-brand-sand/30 sm:p-10'>
             <a href='{{ route('home') }}' class='inline-flex items-baseline gap-2'>
                 <span class='font-display text-2xl font-semibold tracking-[0.16em] text-brand-espresso'>MAFAZA</span>
-                <span class='text-[8px] uppercase tracking-[0.28em] text-brand-mocha'>CMS</span>
+                <span class='text-[8px] uppercase tracking-[0.28em] text-brand-mocha'>Admin</span>
             </a>
 
             <h1 class='mt-10 font-display text-4xl font-medium leading-none text-brand-espresso'>Masuk</h1>
-            <p class='mt-3 text-sm leading-7 text-brand-mocha'>Gunakan akun administrator untuk mengelola katalog.</p>
+            <p class='mt-3 text-sm leading-7 text-brand-mocha'>Masuk untuk mengelola katalog.</p>
 
             @if (session('status'))
                 <div class='mt-6 rounded-2xl border border-brand-sand bg-brand-linen px-4 py-3 text-sm text-brand-espresso' role='status'>
@@ -28,7 +28,7 @@
                 </div>
 
                 <div>
-                    <label for='password' class='text-[9px] uppercase tracking-[0.22em] text-brand-espresso'>Password</label>
+                    <label for='password' class='text-[9px] uppercase tracking-[0.22em] text-brand-espresso'>Kata sandi</label>
                     <input id='password' name='password' type='password' required autocomplete='current-password'
                         class='mt-2 w-full rounded-2xl border border-brand-sand bg-brand-linen px-4 py-3.5 text-sm text-brand-espresso outline-none transition placeholder:text-brand-mocha/50 focus:border-brand-taupe focus:ring-2 focus:ring-brand-rose/20'>
                     @error('password')

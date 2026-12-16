@@ -5,7 +5,6 @@
 
             <div class='relative flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between'>
                 <div>
-                    <p class='text-[9px] uppercase tracking-[0.28em] text-brand-rose'>Ringkasan</p>
                     <h2 class='mt-3 font-display text-3xl font-medium leading-tight sm:text-4xl'>Ringkasan katalog</h2>
                     <p class='mt-3 text-sm text-brand-cream/60'>{{ $store?->store_name ?? 'Mafaza' }}</p>
                 </div>
@@ -34,15 +33,14 @@
             <section class='rounded-[2rem] border border-brand-sand bg-brand-cream'>
                 <div class='flex items-center justify-between gap-4 border-b border-brand-sand px-5 py-4 sm:px-6'>
                     <div>
-                        <p class='text-[9px] uppercase tracking-[0.22em] text-brand-mocha'>Katalog</p>
-                        <h2 class='mt-1 font-display text-2xl text-brand-espresso'>Produk terbaru</h2>
+                        <h2 class='font-display text-2xl text-brand-espresso'>Produk terbaru</h2>
                     </div>
                 </div>
 
                 @if ($latestProducts->isEmpty())
                     <div class='flex min-h-56 flex-col items-center justify-center px-6 py-12 text-center'>
                         <p class='font-display text-2xl text-brand-espresso'>Belum ada produk.</p>
-                        <p class='mt-2 max-w-sm text-sm leading-6 text-brand-mocha'>Produk akan tampil di sini setelah ditambahkan melalui CMS.</p>
+                        <p class='mt-2 max-w-sm text-sm leading-6 text-brand-mocha'>Produk akan tampil di sini setelah ditambahkan.</p>
                     </div>
                 @else
                     <ul class='divide-y divide-brand-sand'>
@@ -64,8 +62,7 @@
             <div class='space-y-6'>
                 <section class='rounded-[2rem] border border-brand-sand bg-brand-cream'>
                     <div class='border-b border-brand-sand px-5 py-4 sm:px-6'>
-                        <p class='text-[9px] uppercase tracking-[0.22em] text-brand-mocha'>Stok</p>
-                        <h2 class='mt-1 font-display text-2xl text-brand-espresso'>Stok rendah</h2>
+                        <h2 class='font-display text-2xl text-brand-espresso'>Stok rendah</h2>
                     </div>
 
                     @if ($lowStockVariants->isEmpty())
@@ -88,8 +85,7 @@
                 </section>
 
                 <section class='rounded-[2rem] border border-brand-sand bg-brand-cream p-5 sm:p-6'>
-                    <p class='text-[9px] uppercase tracking-[0.22em] text-brand-mocha'>Informasi toko</p>
-                    <h2 class='mt-1 font-display text-2xl text-brand-espresso'>{{ $store?->store_name ?? 'Mafaza' }}</h2>
+                    <h2 class='font-display text-2xl text-brand-espresso'>{{ $store?->store_name ?? 'Mafaza' }}</h2>
 
                     <dl class='mt-5 space-y-3 text-sm'>
                         <div class='flex items-start justify-between gap-4'>

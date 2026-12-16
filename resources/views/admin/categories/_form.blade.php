@@ -31,10 +31,10 @@
             </div>
 
             <div>
-                <label for='slug' class='{{ $labelClass }}'>Slug</label>
+                <label for='slug' class='{{ $labelClass }}'>Tautan</label>
                 <input id='slug' name='slug' type='text' value='{{ old('slug', $category?->slug) }}' maxlength='255'
                     class='{{ $inputClass }}'>
-                <p class='{{ $hintClass }}'>Kosongkan untuk membuat slug otomatis dari nama.</p>
+                <p class='{{ $hintClass }}'>Kosongkan untuk dibuat otomatis dari nama.</p>
                 @error('slug')
                     <p class='{{ $errorClass }}'>{{ $message }}</p>
                 @enderror

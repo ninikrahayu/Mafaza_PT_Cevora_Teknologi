@@ -1,16 +1,16 @@
 @props([
-    'title' => 'Dashboard',
+    'title' => 'Dasbor',
     'guest' => false,
 ])
 
 @php
-    $pageTitle = $title.' | Mafaza CMS';
+    $pageTitle = $title.' | Mafaza';
 @endphp
 
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <x-layouts.head :title="$pageTitle" description="Panel administrasi Mafaza untuk mengelola katalog fashion." />
+    <x-layouts.head :title="$pageTitle" description="Panel admin Mafaza." />
 </head>
 <body class="min-h-screen bg-brand-linen font-sans text-brand-espresso antialiased">
     @if ($guest)

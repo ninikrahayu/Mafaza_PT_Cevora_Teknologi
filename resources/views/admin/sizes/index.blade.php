@@ -2,8 +2,8 @@
     <div class='space-y-6'>
         <div class='flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between'>
             <div>
-                <p class='text-[9px] uppercase tracking-[0.26em] text-brand-mocha'>Produk</p>
-                <h2 class='mt-1 font-display text-3xl text-brand-espresso sm:text-4xl'>Ukuran</h2>
+
+                <h2 class='font-display text-3xl text-brand-espresso sm:text-4xl'>Ukuran</h2>
             </div>
 
             <a href='{{ route('admin.sizes.create') }}' class='inline-flex shrink-0 items-center justify-center gap-3 self-start rounded-full bg-brand-espresso px-5 py-3 text-[9px] uppercase tracking-[0.18em] text-brand-cream transition hover:bg-brand-espresso/90 sm:self-auto'>

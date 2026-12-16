@@ -1,6 +1,6 @@
 @props([
     'title' => 'Mafaza',
-    'description' => 'Katalog fashion pilihan dengan nuansa elegan, hangat, dan modern feminine.',
+    'description' => 'Katalog pakaian dan tas Mafaza.',
 ])
 
 <meta charset="utf-8">

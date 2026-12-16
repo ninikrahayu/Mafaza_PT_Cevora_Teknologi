@@ -38,7 +38,7 @@
                             <tr>
                                 <th scope='col' class='px-5 py-4 font-medium sm:px-6'>Warna</th>
                                 <th scope='col' class='px-5 py-4 font-medium'>Ukuran</th>
-                                <th scope='col' class='px-5 py-4 font-medium'>SKU</th>
+                                <th scope='col' class='px-5 py-4 font-medium'>Kode varian</th>
                                 <th scope='col' class='px-5 py-4 font-medium'>Harga</th>
                                 <th scope='col' class='px-5 py-4 font-medium'>Stok</th>
                                 <th scope='col' class='px-5 py-4 font-medium'>Status</th>

@@ -15,8 +15,8 @@
     ])->filter();
     $hasContact = $contactItems->isNotEmpty() || $socialItems->isNotEmpty();
     $gridClass = $hasContact
-        ? 'lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]'
-        : 'lg:grid-cols-[1.4fr_1fr_1fr]';
+        ? 'lg:grid-cols-[1.4fr_1fr_1.2fr]'
+        : 'lg:grid-cols-[1.4fr_1fr]';
 @endphp
 
 <footer id='kontak' class='border-t border-brand-sand bg-brand-cream'>
@@ -24,7 +24,6 @@
         <div>
             <a href='{{ route('home') }}' class='inline-flex items-baseline gap-2'>
                 <span class='font-display text-3xl font-semibold uppercase tracking-[0.16em] text-brand-espresso'>{{ $storeName }}</span>
-                <span class='text-[9px] uppercase tracking-[0.3em] text-brand-mocha'>Studio</span>
             </a>
 
             @if ($store?->store_description)
@@ -41,14 +40,6 @@
             </div>
         </div>
 
-        <div>
-            <p class='text-[10px] uppercase tracking-[0.26em] text-brand-espresso'>Layanan</p>
-            <div class='mt-5 flex flex-col gap-3 text-sm text-brand-mocha'>
-                <span>Pakaian &amp; tas</span>
-                <span>Varian warna &amp; ukuran</span>
-                <span>Pemesanan via WhatsApp</span>
-            </div>
-        </div>
 
         @if ($hasContact)
             <div>

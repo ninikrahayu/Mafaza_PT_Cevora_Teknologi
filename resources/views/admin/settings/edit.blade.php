@@ -1,8 +1,8 @@
 <x-layouts.admin title='Pengaturan Toko'>
     <div class='space-y-6'>
         <div>
-            <p class='text-[9px] uppercase tracking-[0.26em] text-brand-mocha'>Toko</p>
-            <h2 class='mt-1 font-display text-3xl text-brand-espresso sm:text-4xl'>Pengaturan toko</h2>
+
+            <h2 class='font-display text-3xl text-brand-espresso sm:text-4xl'>Pengaturan toko</h2>
             <p class='mt-2 text-sm text-brand-mocha'>Kosongkan kolom yang belum tersedia.</p>
         </div>
 

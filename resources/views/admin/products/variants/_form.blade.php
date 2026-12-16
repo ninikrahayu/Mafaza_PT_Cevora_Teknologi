@@ -57,7 +57,7 @@
             <p class='{{ $hintClass }}'>Warna dan ukuran bersifat opsional. Kosongkan keduanya untuk varian default.</p>
 
             <div>
-                <label for='sku' class='{{ $labelClass }}'>SKU</label>
+                <label for='sku' class='{{ $labelClass }}'>Kode varian</label>
                 <input id='sku' name='sku' type='text' value='{{ old('sku', $variant?->sku) }}' maxlength='100'
                     class='{{ $inputClass }}'>
                 @error('sku')

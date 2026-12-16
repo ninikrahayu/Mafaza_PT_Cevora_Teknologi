@@ -9,9 +9,8 @@
 
 <header class='sticky top-0 z-40 border-b border-brand-sand/70 bg-brand-cream/95 backdrop-blur'>
     <div class='mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:h-24 lg:px-8'>
-        <a href='{{ route('home') }}' class='group inline-flex min-w-0 items-baseline gap-2' aria-label='{{ $storeName }}, kembali ke beranda'>
+        <a href='{{ route('home') }}' class='group inline-flex min-w-0 items-baseline' aria-label='{{ $storeName }}, kembali ke beranda'>
             <span class='font-display text-3xl font-semibold uppercase tracking-[0.16em] text-brand-espresso transition group-hover:text-brand-taupe'>{{ $storeName }}</span>
-            <span class='hidden text-[9px] uppercase tracking-[0.3em] text-brand-mocha sm:block'>Pakaian &amp; Tas</span>
         </a>
 
         <nav class='hidden items-center gap-8 lg:flex' aria-label='Navigasi utama'>

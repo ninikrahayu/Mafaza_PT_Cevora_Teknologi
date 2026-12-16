@@ -24,7 +24,7 @@ class AdminAuthenticationTest extends TestCase
         $this->get(route('admin.login'))
             ->assertOk()
             ->assertSee('Email', false)
-            ->assertSee('Password', false);
+            ->assertSee('Kata sandi', false);
     }
 
     public function test_authenticated_user_is_redirected_from_login_to_dashboard(): void

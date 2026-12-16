@@ -1,11 +1,11 @@
 @props([
     'title' => null,
-    'description' => 'Katalog fashion pilihan dengan nuansa elegan, hangat, dan modern feminine.',
+    'description' => 'Katalog pakaian dan tas Mafaza.',
     'store' => null,
 ])
 
 @php
-    $pageTitle = $title ? $title.' | Mafaza' : 'Mafaza | Fashion & Lifestyle';
+    $pageTitle = $title ? $title.' | Mafaza' : 'Mafaza | Katalog Fashion';
 @endphp
 
 <!DOCTYPE html>

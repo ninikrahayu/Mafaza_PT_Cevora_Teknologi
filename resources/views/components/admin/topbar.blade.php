@@ -1,4 +1,4 @@
-@props(['title' => 'Dashboard'])
+@props(['title' => 'Dasbor'])
 
 @php
     $user = auth()->user();
@@ -8,8 +8,7 @@
 <header class='sticky top-0 z-30 border-b border-brand-sand bg-brand-linen/90 backdrop-blur'>
     <div class='flex min-h-20 items-center justify-between gap-4 px-4 sm:px-6 lg:px-8'>
         <div>
-            <p class='text-[9px] uppercase tracking-[0.26em] text-brand-mocha'>Admin / {{ $title }}</p>
-            <h1 class='mt-1 font-display text-2xl font-medium leading-none text-brand-espresso sm:text-3xl'>{{ $title }}</h1>
+            <h1 class='font-display text-2xl font-medium leading-none text-brand-espresso sm:text-3xl'>{{ $title }}</h1>
         </div>
 
         <div class='flex items-center gap-2 sm:gap-3'>
