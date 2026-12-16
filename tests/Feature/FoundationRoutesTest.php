@@ -14,9 +14,13 @@ class FoundationRoutesTest extends TestCase
         $this->get('/produk/produk-tidak-dikenal')->assertNotFound();
     }
 
-    public function test_admin_pages_are_accessible(): void
+    public function test_admin_login_page_is_accessible(): void
     {
         $this->get('/admin/login')->assertOk()->assertViewIs('admin.auth.login');
-        $this->get('/admin/dashboard')->assertOk()->assertViewIs('admin.dashboard');
+    }
+
+    public function test_admin_dashboard_requires_authentication(): void
+    {
+        $this->get('/admin/dashboard')->assertRedirect(route('admin.login'));
     }
 }
