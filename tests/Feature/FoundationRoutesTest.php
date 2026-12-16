@@ -10,7 +10,8 @@ class FoundationRoutesTest extends TestCase
     {
         $this->get('/')->assertOk()->assertViewIs('frontend.home');
         $this->get('/produk')->assertOk()->assertViewIs('frontend.products.index');
-        $this->get('/produk/contoh-produk')->assertOk()->assertViewIs('frontend.products.show');
+        $this->get('/produk/ivory-sleeveless-dress')->assertOk()->assertViewIs('frontend.products.show');
+        $this->get('/produk/produk-tidak-dikenal')->assertNotFound();
     }
 
     public function test_admin_pages_are_accessible(): void
