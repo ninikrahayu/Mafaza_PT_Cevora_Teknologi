@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\Admin\ProductRequest;
 use App\Models\Category;
 use App\Models\Product;
+use App\Support\ProductImageStorage;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\RedirectResponse;
@@ -78,8 +79,13 @@ class ProductController extends Controller
     public function destroy(Product $product): RedirectResponse
     {
         $name = $product->name;
+        $imagePaths = $product->images()->pluck('image_path')->filter()->unique();
 
         $product->delete();
+
+        foreach ($imagePaths as $path) {
+            ProductImageStorage::deleteIfUnused($path);
+        }
 
         return redirect()
             ->route('admin.products.index')

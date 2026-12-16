@@ -1,11 +1,12 @@
 @php
     $navigation = [
-        ['label' => 'Dashboard', 'href' => route('admin.dashboard'), 'active' => request()->routeIs('admin.dashboard'), 'enabled' => true],
+        ['label' => 'Ringkasan', 'href' => route('admin.dashboard'), 'active' => request()->routeIs('admin.dashboard'), 'enabled' => true],
         ['label' => 'Produk', 'href' => route('admin.products.index'), 'active' => request()->routeIs('admin.products.*'), 'enabled' => true],
         ['label' => 'Kategori', 'href' => route('admin.categories.index'), 'active' => request()->routeIs('admin.categories.*'), 'enabled' => true],
-        ['label' => 'Varian', 'href' => null, 'active' => false, 'enabled' => false],
-        ['label' => 'Banner', 'href' => null, 'active' => false, 'enabled' => false],
-        ['label' => 'Pengaturan', 'href' => null, 'active' => false, 'enabled' => false],
+        ['label' => 'Warna', 'href' => route('admin.colors.index'), 'active' => request()->routeIs('admin.colors.*'), 'enabled' => true],
+        ['label' => 'Ukuran', 'href' => route('admin.sizes.index'), 'active' => request()->routeIs('admin.sizes.*'), 'enabled' => true],
+        ['label' => 'Banner', 'href' => route('admin.banners.index'), 'active' => request()->routeIs('admin.banners.*'), 'enabled' => true],
+        ['label' => 'Pengaturan', 'href' => route('admin.settings.edit'), 'active' => request()->routeIs('admin.settings.*'), 'enabled' => true],
     ];
 @endphp
 
@@ -42,7 +43,7 @@
             <p class="text-[9px] uppercase tracking-[0.22em] text-brand-rose">Tampilan toko</p>
             <p class="mt-2 font-display text-xl leading-tight">Lihat sisi pelanggan</p>
             <a href="{{ route('home') }}" class="mt-4 inline-flex items-center gap-2 text-[9px] uppercase tracking-[0.18em] text-brand-cream/70 transition hover:text-brand-cream">
-                Buka frontend
+                Buka toko
                 <span aria-hidden="true">&rarr;</span>
             </a>
         </div>

@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\MediaUrl;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
@@ -25,6 +26,20 @@ class Banner extends Model
             'is_active' => 'boolean',
             'sort_order' => 'integer',
         ];
+    }
+
+    public function getImageUrlAttribute(): ?string
+    {
+        return MediaUrl::for($this->image_path);
+    }
+
+    public function getPlacementLabelAttribute(): string
+    {
+        return match ($this->placement) {
+            'hero' => 'Banner utama',
+            'promo' => 'Banner promosi',
+            default => ucfirst($this->placement),
+        };
     }
 
     public function scopeActive(Builder $query): Builder

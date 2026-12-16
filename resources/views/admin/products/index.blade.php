@@ -94,6 +94,8 @@
                                     <td class='px-5 py-4 text-[10px] uppercase tracking-[0.12em] text-brand-mocha/80'>{{ $product->updated_at?->format('d M Y') }}</td>
                                     <td class='px-5 py-4 sm:px-6'>
                                         <div class='flex items-center justify-end gap-2'>
+                                            <a href='{{ route('admin.products.images.index', $product) }}' class='rounded-full border border-brand-sand px-3 py-2 text-[9px] uppercase tracking-[0.14em] text-brand-mocha transition hover:border-brand-taupe hover:text-brand-espresso'>Foto</a>
+                                            <a href='{{ route('admin.products.variants.index', $product) }}' class='rounded-full border border-brand-sand px-3 py-2 text-[9px] uppercase tracking-[0.14em] text-brand-mocha transition hover:border-brand-taupe hover:text-brand-espresso'>Varian</a>
                                             <a href='{{ route('admin.products.edit', $product) }}' class='rounded-full border border-brand-sand px-3 py-2 text-[9px] uppercase tracking-[0.14em] text-brand-mocha transition hover:border-brand-taupe hover:text-brand-espresso'>Ubah</a>
                                             <form method='POST' action='{{ route('admin.products.destroy', $product) }}' onsubmit="return confirm('Hapus produk ini beserta varian dan fotonya?')">
                                                 @csrf

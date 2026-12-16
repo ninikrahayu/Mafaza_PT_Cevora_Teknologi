@@ -1,4 +1,4 @@
-<x-layouts.admin title='Dashboard'>
+<x-layouts.admin title='Ringkasan'>
     <div class='space-y-6'>
         <section class='relative overflow-hidden rounded-[2rem] bg-brand-espresso p-6 text-brand-cream sm:p-8'>
             <div class='pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full border border-white/10'></div>
@@ -6,7 +6,7 @@
             <div class='relative flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between'>
                 <div>
                     <p class='text-[9px] uppercase tracking-[0.28em] text-brand-rose'>Ringkasan</p>
-                    <h2 class='mt-3 font-display text-3xl font-medium leading-tight sm:text-4xl'>Dashboard katalog</h2>
+                    <h2 class='mt-3 font-display text-3xl font-medium leading-tight sm:text-4xl'>Ringkasan katalog</h2>
                     <p class='mt-3 text-sm text-brand-cream/60'>{{ $store?->store_name ?? 'Mafaza' }}</p>
                 </div>
 
