@@ -7,6 +7,34 @@
 @source "../**/*.vue";
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Jost', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+
+    --color-brand-cream: #fff9f6;
+    --color-brand-linen: #f8f2ee;
+    --color-brand-blush: #f3e4dc;
+    --color-brand-sand: #e8d9d0;
+    --color-brand-rose: #d8b4a0;
+    --color-brand-taupe: #c9a38e;
+    --color-brand-mocha: #7a675d;
+    --color-brand-espresso: #3e312b;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-brand-linen);
+        color: var(--color-brand-espresso);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+        background-color: var(--color-brand-rose);
+        color: var(--color-brand-espresso);
+    }
 }
