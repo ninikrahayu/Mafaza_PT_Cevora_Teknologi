@@ -62,7 +62,7 @@
     <div class='border-t border-brand-sand'>
         <div class='mx-auto flex max-w-7xl flex-col gap-3 px-4 py-6 text-[10px] uppercase tracking-[0.18em] text-brand-mocha sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8'>
             <p>&copy; {{ date('Y') }} Mafaza. Semua hak dilindungi.</p>
-            <p>Dirancang dengan sentuhan hangat untuk gaya sehari-hari.</p>
+            <p>Pemesanan melalui WhatsApp.</p>
         </div>
     </div>
 </footer>

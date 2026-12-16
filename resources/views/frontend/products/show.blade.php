@@ -25,7 +25,6 @@
                         class='aspect-[4/5] w-full object-cover object-center'
                     >
                 </div>
-                <p class='mt-4 text-[9px] uppercase tracking-[0.18em] text-brand-taupe'>Foto contoh dari aset katalog Mafaza</p>
             </div>
 
             <div class='min-w-0 lg:py-4'>
@@ -62,8 +61,6 @@
                     </svg>
                     Tanya via WhatsApp
                 </a>
-                <p class='mt-3 text-center text-[9px] uppercase tracking-[0.18em] text-brand-taupe'>Integrasi WhatsApp aktif pada tahap berikutnya</p>
-
                 <div class='mt-8 divide-y divide-brand-sand border-y border-brand-sand'>
                     <details class='group py-4' open>
                         <summary class='flex cursor-pointer list-none items-center justify-between gap-4 text-[10px] uppercase tracking-[0.22em] text-brand-espresso [&::-webkit-details-marker]:hidden'>
@@ -71,13 +68,6 @@
                             <span class='text-brand-taupe transition group-open:rotate-45' aria-hidden='true'>+</span>
                         </summary>
                         <p class='mt-3 text-sm leading-7 text-brand-mocha'>{{ $product['description'] }}</p>
-                    </details>
-                    <details class='group py-4'>
-                        <summary class='flex cursor-pointer list-none items-center justify-between gap-4 text-[10px] uppercase tracking-[0.22em] text-brand-espresso [&::-webkit-details-marker]:hidden'>
-                            Catatan Katalog
-                            <span class='text-brand-taupe transition group-open:rotate-45' aria-hidden='true'>+</span>
-                        </summary>
-                        <p class='mt-3 text-sm leading-7 text-brand-mocha'>Data pada halaman ini masih berupa data contoh. Harga, ketersediaan, dan varian akan dihubungkan ke database pada tahap berikutnya.</p>
                     </details>
                 </div>
             </div>

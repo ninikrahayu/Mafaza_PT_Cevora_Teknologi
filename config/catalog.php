@@ -3,8 +3,8 @@
 return [
     'store' => [
         'name' => 'Mafaza',
-        'tagline' => 'Pakaian & tas dengan palet hangat dan potongan yang tenang.',
-        'description' => 'Katalog pakaian dan tas pilihan untuk gaya sehari-hari yang elegan, feminin, dan mudah dipadukan.',
+        'tagline' => 'Pakaian dan tas untuk gaya sehari-hari.',
+        'description' => 'Katalog pakaian dan tas Mafaza. Temukan potongan favorit Anda dan lanjutkan pemesanan melalui WhatsApp.',
         'whatsapp_number' => null,
         'email' => null,
         'address' => null,
@@ -16,23 +16,22 @@ return [
     ],
 
     'hero' => [
-        'eyebrow' => 'Pakaian & Tas · Koleksi Terkurasi',
-        'title' => 'Gaya yang tenang, dipilih dengan teliti.',
-        'description' => 'Mafaza menghadirkan pakaian dan tas dengan palet hangat, potongan yang nyaman, dan detail yang mudah dipadukan untuk hari-hari Anda.',
+        'eyebrow' => 'Koleksi Pakaian & Tas',
+        'title' => 'Temukan pakaian dan tas favorit Anda.',
+        'description' => 'Jelajahi koleksi Mafaza dan temukan potongan yang sesuai dengan gaya Anda.',
         'primary_cta' => 'Lihat Katalog',
         'secondary_cta' => 'Jelajahi Kategori',
         'image' => 'assets/images/hero-editorial.webp',
-        'image_alt' => 'Model berambut pirang berdiri di area terbuka kota Tallinn dengan busana bernuansa netral.',
-        'caption' => 'Potongan netral untuk dipadukan setiap hari.',
+        'image_alt' => 'Model berambut pirang berdiri di area terbuka kota Tallinn dengan busana kasual.',
     ],
 
     'categories' => [
-        ['name' => 'Atasan', 'slug' => 'atasan', 'caption' => 'Rajutan, kemeja, dan lapisan ringan.', 'image' => 'assets/images/beige-collared-knit.webp', 'alt' => 'Model mengenakan atasan rajutan kerah warna beige.'],
-        ['name' => 'Bawahan', 'slug' => 'bawahan', 'caption' => 'Potongan nyaman untuk setiap hari.', 'image' => 'assets/images/cream-wide-leg-trousers.webp', 'alt' => 'Model mengenakan kamisol cream dan celana wide-leg.'],
+        ['name' => 'Atasan', 'slug' => 'atasan', 'caption' => 'Kemeja, rajutan, dan atasan ringan.', 'image' => 'assets/images/beige-collared-knit.webp', 'alt' => 'Model mengenakan atasan rajutan kerah warna beige.'],
+        ['name' => 'Bawahan', 'slug' => 'bawahan', 'caption' => 'Celana, rok, dan potongan nyaman.', 'image' => 'assets/images/cream-wide-leg-trousers.webp', 'alt' => 'Model mengenakan kamisol cream dan celana wide-leg.'],
         ['name' => 'Dress', 'slug' => 'dress', 'caption' => 'Siluet utuh yang mudah dipadukan.', 'image' => 'assets/images/ivory-sleeveless-dress.webp', 'alt' => 'Model mengenakan dress tanpa lengan warna ivory.'],
-        ['name' => 'Outerwear', 'slug' => 'outerwear', 'caption' => 'Lapisan ringan untuk cuaca yang berubah.', 'image' => 'assets/images/soft-wool-coat.webp', 'alt' => 'Model mengenakan mantel panjang sambil memegang tas putih.'],
+        ['name' => 'Outerwear', 'slug' => 'outerwear', 'caption' => 'Lapisan untuk berbagai cuaca.', 'image' => 'assets/images/soft-wool-coat.webp', 'alt' => 'Model mengenakan mantel panjang sambil memegang tas putih.'],
         ['name' => 'Setelan', 'slug' => 'setelan', 'caption' => 'Kombinasi serasi dalam satu langkah.', 'image' => 'assets/images/beige-knit-lounge-set.webp', 'alt' => 'Model mengenakan setelan rajutan warna beige.'],
-        ['name' => 'Tas', 'slug' => 'tas', 'caption' => 'Pelengkap akhir dengan garis bersih.', 'image' => 'assets/images/ivory-leather-handbag.webp', 'alt' => 'Tas tangan kulit putih dengan kancing perak.'],
+        ['name' => 'Tas', 'slug' => 'tas', 'caption' => 'Tas untuk melengkapi tampilan.', 'image' => 'assets/images/ivory-leather-handbag.webp', 'alt' => 'Tas tangan kulit putih dengan kancing perak.'],
     ],
 
     'products' => [
@@ -56,16 +55,16 @@ return [
 
     'banner' => [
         'eyebrow' => 'Koleksi Editorial',
-        'title' => 'Tas dengan garis yang tenang.',
-        'description' => 'Lengkapi tampilan dengan tas berwarna netral yang mudah dipadukan bersama pakaian favorit Anda.',
+        'title' => 'Tas untuk melengkapi gaya Anda.',
+        'description' => 'Temukan tas pilihan yang mudah dipadukan dengan pakaian favorit Anda.',
         'cta' => 'Lihat Katalog',
         'image' => 'assets/images/banner-editorial-bag.webp',
         'alt' => 'Model berdiri di latar putih sambil memegang tas wanita warna beige.',
     ],
 
     'advantages' => [
-        ['number' => '01', 'title' => 'Pakaian & tas terkurasi', 'description' => 'Katalog difokuskan pada pakaian dan tas yang mudah dipadukan dalam palet hangat.'],
-        ['number' => '02', 'title' => 'Pemesanan via WhatsApp', 'description' => 'Setelah menemukan produk, lanjutkan pemesanan melalui percakapan WhatsApp.'],
+        ['number' => '01', 'title' => 'Pakaian & tas', 'description' => 'Pilihan pakaian dan tas untuk berbagai gaya.'],
+        ['number' => '02', 'title' => 'Pemesanan via WhatsApp', 'description' => 'Lanjutkan pemesanan melalui percakapan WhatsApp.'],
         ['number' => '03', 'title' => 'Warna & ukuran', 'description' => 'Pakaian memiliki pilihan warna dan ukuran; tas tersedia dalam pilihan warna.'],
     ],
 ];

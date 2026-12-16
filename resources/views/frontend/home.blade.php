@@ -32,9 +32,6 @@
                     </a>
                 </div>
 
-                <p class='mt-10 max-w-md border-t border-brand-sand pt-5 text-[10px] uppercase leading-6 tracking-[0.2em] text-brand-taupe'>
-                    Pakaian &amp; tas · Warna netral · Pemesanan melalui WhatsApp
-                </p>
             </div>
 
             <figure class='min-w-0'>
@@ -50,10 +47,6 @@
                         >
                     </div>
                 </div>
-                <figcaption class='mt-4 flex items-center justify-between gap-4 px-1 text-[9px] uppercase tracking-[0.2em] text-brand-mocha'>
-                    <span>{{ $hero['caption'] }}</span>
-                    <span class='shrink-0 text-brand-taupe'>01 / Mafaza</span>
-                </figcaption>
             </figure>
         </div>
     </section>
@@ -64,20 +57,17 @@
                 <p class='text-[10px] uppercase tracking-[0.32em] text-brand-mocha'>Kategori</p>
                 <h2 class='mt-3 max-w-xl font-display text-4xl font-medium leading-tight text-brand-espresso sm:text-5xl'>Mulai dari siluet favorit.</h2>
             </div>
-            <p class='max-w-sm text-sm leading-7 text-brand-mocha'>Dari atasan hingga tas, temukan potongan yang mudah dipadukan dalam palet hangat Mafaza.</p>
         </div>
 
         <div class='mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 xl:grid-cols-6'>
             @foreach ($categories as $category)
                 @php
                     $categoryName = $category['name'];
-                    $categoryCaption = $category['caption'];
                     $categoryImage = $category['image'];
                     $categoryAlt = $category['alt'];
                 @endphp
                 <x-frontend.category-card
                     :name='$categoryName'
-                    :caption='$categoryCaption'
                     :image='$categoryImage'
                     :alt='$categoryAlt'
                     :href='$catalogUrl'

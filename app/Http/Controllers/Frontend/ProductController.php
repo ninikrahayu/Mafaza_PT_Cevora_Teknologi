@@ -11,7 +11,6 @@ class ProductController extends Controller
     {
         return view('frontend.products.index', [
             'products' => config('catalog.products'),
-            'categories' => config('catalog.categories'),
         ]);
     }
 
