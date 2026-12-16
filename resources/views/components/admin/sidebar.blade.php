@@ -2,7 +2,7 @@
     $navigation = [
         ['label' => 'Dashboard', 'href' => route('admin.dashboard'), 'active' => request()->routeIs('admin.dashboard'), 'enabled' => true],
         ['label' => 'Produk', 'href' => null, 'active' => false, 'enabled' => false],
-        ['label' => 'Kategori', 'href' => null, 'active' => false, 'enabled' => false],
+        ['label' => 'Kategori', 'href' => route('admin.categories.index'), 'active' => request()->routeIs('admin.categories.*'), 'enabled' => true],
         ['label' => 'Varian', 'href' => null, 'active' => false, 'enabled' => false],
         ['label' => 'Banner', 'href' => null, 'active' => false, 'enabled' => false],
         ['label' => 'Pengaturan', 'href' => null, 'active' => false, 'enabled' => false],
