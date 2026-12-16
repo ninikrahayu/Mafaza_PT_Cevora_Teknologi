@@ -1,6 +1,7 @@
 @props([
     'title' => null,
     'description' => 'Katalog fashion pilihan dengan nuansa elegan, hangat, dan modern feminine.',
+    'store' => null,
 ])
 
 @php
@@ -18,14 +19,14 @@
     </a>
 
     <div class="flex min-h-screen flex-col">
-        <x-frontend.topbar />
-        <x-frontend.navbar />
+        <x-frontend.topbar :store="$store" />
+        <x-frontend.navbar :store="$store" />
 
         <main id="main-content" class="flex-1">
             {{ $slot }}
         </main>
 
-        <x-frontend.footer />
+        <x-frontend.footer :store="$store" />
     </div>
 </body>
 </html>

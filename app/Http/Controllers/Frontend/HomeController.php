@@ -3,27 +3,49 @@
 namespace App\Http\Controllers\Frontend;
 
 use App\Http\Controllers\Controller;
+use App\Models\Banner;
+use App\Models\Category;
+use App\Models\Product;
+use App\Models\StoreSetting;
 use Illuminate\Contracts\View\View;
 
 class HomeController extends Controller
 {
     public function index(): View
     {
-        $catalog = config('catalog');
-        $products = collect($catalog['products'])->keyBy('slug');
+        $categories = Category::query()
+            ->active()
+            ->ordered()
+            ->get();
 
-        $featuredProducts = collect($catalog['featured_product_slugs'])
-            ->map(fn (string $slug) => $products->get($slug))
-            ->filter()
-            ->values()
-            ->all();
+        $featuredProducts = Product::query()
+            ->visible()
+            ->featured()
+            ->with([
+                'category',
+                'primaryImage',
+                'variants' => fn ($query) => $query->where('is_active', true)->orderBy('price'),
+            ])
+            ->latest('id')
+            ->take(4)
+            ->get();
 
-        return view('frontend.home', [
-            'hero' => $catalog['hero'],
-            'categories' => $catalog['categories'],
-            'featuredProducts' => $featuredProducts,
-            'banner' => $catalog['banner'],
-            'advantages' => $catalog['advantages'],
-        ]);
+        $hero = Banner::query()
+            ->active()
+            ->placement('hero')
+            ->orderBy('sort_order')
+            ->orderBy('id')
+            ->first();
+
+        $promo = Banner::query()
+            ->active()
+            ->placement('promo')
+            ->orderBy('sort_order')
+            ->orderBy('id')
+            ->first();
+
+        $store = StoreSetting::current();
+
+        return view('frontend.home', compact('categories', 'featuredProducts', 'hero', 'promo', 'store'));
     }
 }
